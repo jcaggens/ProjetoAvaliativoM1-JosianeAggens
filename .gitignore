@@ -1,0 +1,6 @@
+# ambiente virtual do Python
+venv/
+
+# arquivos que o Python e o Jupyter criam sozinhos
+__pycache__/
+.ipynb_checkpoints/
